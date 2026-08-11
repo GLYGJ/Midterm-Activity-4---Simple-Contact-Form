@@ -1,0 +1,72 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f2f2f2;
+  color: #333;
+  margin: 0;
+}
+
+.container {
+  width: 400px;
+  margin: 50px auto;
+  padding: 30px;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+.container h1 {
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 25px;
+}
+.container form label {
+  display: block;
+  margin-top: 15px;
+  font-weight: bold;
+}
+.container form input {
+  width: 100%;
+  padding: 12px;
+  margin-top: 5px;
+  box-sizing: border-box;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 15px;
+}
+.container form textarea {
+  width: 100%;
+  padding: 12px;
+  margin-top: 5px;
+  box-sizing: border-box;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 15px;
+  height: 100px;
+  resize: none;
+}
+.container form button {
+  width: 100%;
+  margin-top: 20px;
+  padding: 12px;
+  background: #5d6163;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+.container form button:hover {
+  opacity: 0.8;
+}
+.container #confirmation {
+  margin-top: 20px;
+  text-align: center;
+}
+
+@media screen and (max-width: 768px) {
+  .container {
+    width: 80%;
+    margin: 30px auto;
+  }
+}
+
+/*# sourceMappingURL=style.css.map */
